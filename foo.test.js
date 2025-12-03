@@ -1,5 +1,5 @@
-const { expect, test } = require('@jest/globals');
-const { thisCanNotBeDebugged } = require('./foo');
+import { expect, test } from '@jest/globals';
+import { thisCanNotBeDebugged } from './foo';
 
 const thisCanBeDebugged = 3;
 
